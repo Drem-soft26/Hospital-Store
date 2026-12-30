@@ -51,12 +51,6 @@ export default function Navbar() {
               Home
             </Link>
 
-            <Link
-              href="/about"
-              className="text-sm font-medium text-gray-700 transition hover:text-blue-600"
-            >
-              About
-            </Link>
 
             <Link
               href="/daily-receive-payment-outdoor"
@@ -73,18 +67,13 @@ export default function Navbar() {
             </Link>
 
             <Link
-              href="/software"
+              href="/diagnosis-summary"
               className="text-sm font-medium text-gray-700 transition hover:text-blue-600"
             >
-              Software
+              diagnosis-summary
             </Link>
 
-            <Link
-              href="/contact"
-              className="text-sm font-medium text-gray-700 transition hover:text-blue-600"
-            >
-              Contact
-            </Link>
+           
 
             {/* User */}
             {!loading && user && (
